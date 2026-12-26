@@ -77,9 +77,6 @@ DevOps Engineer based in **Central Jakarta**. Spending most of my time around Ku
 | `open-telemetry/opentelemetry-collector` | [#16771](https://github.com/open-telemetry/opentelemetry-collector/pull/16771) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Avoid StatusReporter deadlock on async fatal errors during startup |
 | `kubernetes-sigs/kubespray` | [#13929](https://github.com/kubernetes-sigs/kubespray/pull/13929) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | add SSH keepalive to ssh_args |
 | `kubernetes-sigs/headlamp` | [#9916](https://github.com/kubernetes-sigs/headlamp/pull/9916) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | log actual http status in request completion log |
-| `godwimp/catcation` | [#2](https://github.com/godwimp/catcation/pull/2) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | UDAH FINAL COY |
-| `godwimp/catcation` | [#1](https://github.com/godwimp/catcation/pull/1) | ![status](https://img.shields.io/badge/merged-8957e5?style=flat-square) | Deleted javascripts |
-| `godwimp/quizapp_tubes` | [#1](https://github.com/godwimp/quizapp_tubes/pull/1) | ![status](https://img.shields.io/badge/merged-8957e5?style=flat-square) | Test Kontribusi |
 <!-- OSS-PRS:END -->
 
 ---
