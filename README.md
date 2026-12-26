@@ -70,11 +70,9 @@ DevOps Engineer based in **Central Jakarta**. Spending most of my time around Ku
 
 ### `$ open-source --contributions`
 
-| Project | PR | Status | Summary |
-|---|---|---|---|
-| **Headlamp** (`kubernetes-sigs`) | [#9916](https://github.com/kubernetes-sigs/headlamp/pull/9916) | ![status](https://img.shields.io/github/pulls/detail/state/kubernetes-sigs/headlamp/9916?style=flat-square&label=) | Log actual HTTP status & handle `context.Canceled` |
-| **Kubespray** (`kubernetes-sigs`) | [#13929](https://github.com/kubernetes-sigs/kubespray/pull/13929) | ![status](https://img.shields.io/github/pulls/detail/state/kubernetes-sigs/kubespray/13929?style=flat-square&label=&v=1) | Add SSH keepalive to `ssh_args` for dead `ControlPersist` sockets |
-| **OpenTelemetry Collector** | [#16771](https://github.com/open-telemetry/opentelemetry-collector/pull/16771) | ![status](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-collector/16771?style=flat-square&label=) | Avoid `StatusReporter` deadlock on async fatal errors during startup |
+<!-- OSS-PRS:START -->
+_Updating automatically..._
+<!-- OSS-PRS:END -->
 
 ---
 
