@@ -20,6 +20,50 @@ DevOps Engineer based in **Central Jakarta**. Spending most of my time around Ku
 
 ---
 
+### `$ kubectl get certifications`
+
+<div align="center">
+  <a href="https://www.credly.com/badges/9e40ccfd-27c4-4553-9317-08a3ca5fb1b2/public_url">
+    <img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="120" alt="Kubestronaut" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://www.credly.com/badges/b85fbfc5-0eab-4c38-bf68-40f33ecef8c7/public_url">
+    <img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="90" alt="CKA" />
+  </a>
+  <a href="https://www.credly.com/badges/e92a88c3-8e19-42b6-8caf-c7239f17596b/public_url">
+    <img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="90" alt="CKAD" />
+  </a>
+  <a href="https://www.credly.com/badges/962db9db-32d5-4a29-9df3-3ff644ff5dd0/public_url">
+    <img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" width="90" alt="CKS" />
+  </a>
+  <a href="https://www.credly.com/badges/efc7ed8f-0ab3-4cbc-b250-26b8577f276c/public_url">
+    <img src="https://images.credly.com/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" width="90" alt="KCNA" />
+  </a>
+  <a href="https://www.credly.com/badges/344573a2-c67f-4d8b-93a8-e58425058617/public_url">
+    <img src="https://images.credly.com/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" width="90" alt="KCSA" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://www.credly.com/badges/da947605-3f80-4245-b7f2-e493496f512d/public_url">
+    <img src="https://images.credly.com/images/66e05013-1377-4074-863d-c68abd7b5c31/Red_Hat_Training__Getting_Started_with_Linux_Fundamentals.png" width="75" alt="Red Hat RH104" />
+  </a>
+  <a href="https://www.credly.com/badges/4d8a1f42-c04a-454a-8fa3-219f2c8f3939/public_url">
+    <img src="https://images.credly.com/images/98c28b21-fd22-4f99-b6cf-6a5ce79b6720/blob" width="75" alt="Mission Critical Automation" />
+  </a>
+  <a href="https://www.credly.com/badges/b8bbbb57-9106-47f9-9c81-ecf1a1afa5aa/public_url">
+    <img src="https://images.credly.com/images/365afba2-a24a-4658-a462-7b56dff6d0d5/blob" width="75" alt="Server / Cloud OS" />
+  </a>
+</div>
+
+<p align="center">
+  <sub><a href="https://www.credly.com/users/reihan-syahfitra-wirawan">Verify all badges on Credly →</a></sub>
+</p>
+
+---
+
 ### `$ kubectl get tech-stack`
 
 <p>
