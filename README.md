@@ -73,7 +73,8 @@ DevOps Engineer based in **Central Jakarta**. Spending most of my time around Ku
 <!-- OSS-PRS:START -->
 | Project | PR | Status | Title |
 |---|---|---|---|
-| `traefik/traefik` | [#14688](https://github.com/traefik/traefik/pull/14688) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | gateway: drop stale Traefik parent statuses removed from spec |
+| `rancher/fleet` | [#6284](https://github.com/rancher/fleet/pull/6284) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Skip duplicate helmSecretName clone when in downstreamResources |
+| `traefik/traefik` | [#14688](https://github.com/traefik/traefik/pull/14688) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Drop stale parent statuses removed from route spec |
 | `kubernetes-sigs/aws-iam-authenticator` | [#1131](https://github.com/kubernetes-sigs/aws-iam-authenticator/pull/1131) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | server: keep HTTP error log writer open until shutdown |
 | `cilium/cilium` | [#50983](https://github.com/cilium/cilium/pull/50983) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | cilium-cli: Wait RetryDelay between exec retries in connectivity checks |
 | `kubernetes-sigs/kind` | [#4347](https://github.com/kubernetes-sigs/kind/pull/4347) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | stop silently dropping v1beta4 map extraArgs and warn on unmatched patches |
