@@ -73,6 +73,7 @@ DevOps Engineer based in **Central Jakarta**. Spending most of my time around Ku
 <!-- OSS-PRS:START -->
 | Project | PR | Status | Title |
 |---|---|---|---|
+| `rancher/fleet` | [#6289](https://github.com/rancher/fleet/pull/6289) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Collect bundle and bundledeployment metrics on empty status patch |
 | `rancher/fleet` | [#6285](https://github.com/rancher/fleet/pull/6285) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Track source hash so shared downstreamResources update all bundles |
 | `rancher/fleet` | [#6284](https://github.com/rancher/fleet/pull/6284) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Skip duplicate helmSecretName clone when in downstreamResources |
 | `traefik/traefik` | [#14688](https://github.com/traefik/traefik/pull/14688) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Drop stale parent statuses removed from route spec |
