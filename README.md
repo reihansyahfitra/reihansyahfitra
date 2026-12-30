@@ -81,7 +81,7 @@ DevOps Engineer based in **Central Jakarta**. Spending most of my time around Ku
 | `cilium/cilium` | [#50983](https://github.com/cilium/cilium/pull/50983) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | cilium-cli: Wait RetryDelay between exec retries in connectivity checks |
 | `kubernetes-sigs/kind` | [#4347](https://github.com/kubernetes-sigs/kind/pull/4347) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | stop silently dropping v1beta4 map extraArgs and warn on unmatched patches |
 | `open-telemetry/opentelemetry-collector` | [#16771](https://github.com/open-telemetry/opentelemetry-collector/pull/16771) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | Avoid StatusReporter deadlock on async fatal errors during startup |
-| `kubernetes-sigs/kubespray` | [#13929](https://github.com/kubernetes-sigs/kubespray/pull/13929) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | add SSH keepalive to ssh_args |
+| `kubernetes-sigs/kubespray` | [#13929](https://github.com/kubernetes-sigs/kubespray/pull/13929) | ![status](https://img.shields.io/badge/closed-da3633?style=flat-square) | add SSH keepalive to ssh_args |
 | `kubernetes-sigs/headlamp` | [#9916](https://github.com/kubernetes-sigs/headlamp/pull/9916) | ![status](https://img.shields.io/badge/open-238636?style=flat-square) | log actual http status in request completion log |
 <!-- OSS-PRS:END -->
 
